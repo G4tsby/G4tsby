@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "uc-work",
-  "updatedAt": "2026-12-23T00:37:11.477Z",
+  "updatedAt": "2026-12-24T00:37:10.800Z",
   "daily": [
     {
       "agent": "all",
@@ -4062,9 +4062,9 @@
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 216844,
-      "cacheReadTokens": 1641169,
-      "inputTokens": 16,
+      "cacheCreationTokens": 1855934,
+      "cacheReadTokens": 57945886,
+      "inputTokens": 726,
       "metadata": {
         "agents": [
           "claude"
@@ -4072,36 +4072,95 @@
       },
       "modelBreakdowns": [
         {
-          "cacheCreation1hTokens": 216844,
-          "cacheCreationTokens": 216844,
-          "cacheReadTokens": 1641169,
-          "cost": 2.2036298000000003,
-          "inputTokens": 16,
+          "cacheCreation1hTokens": 400021,
+          "cacheCreationTokens": 400021,
+          "cacheReadTokens": 5728017,
+          "cost": 5.2018194000000015,
+          "inputTokens": 72,
           "modelName": "claude-opus-5-6",
-          "outputTokens": 7029
+          "outputTokens": 42788
+        },
+        {
+          "cacheCreation1hTokens": 891222,
+          "cacheCreationTokens": 891222,
+          "cacheReadTokens": 26076186,
+          "cost": 28.305301200000013,
+          "inputTokens": 434,
+          "modelName": "claude-fable-5-2",
+          "outputTokens": 220676
+        },
+        {
+          "cacheCreation1hTokens": 455187,
+          "cacheCreationTokens": 455187,
+          "cacheReadTokens": 25483505,
+          "cost": 9.913593000000002,
+          "inputTokens": 194,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 58731
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 109504,
+          "cacheReadTokens": 658178,
+          "cost": 0.02609438,
+          "inputTokens": 26,
+          "modelName": "claude-haiku-5-5",
+          "outputTokens": 11644
         }
       ],
       "modelsUsed": [
-        "claude-opus-5-6"
+        "claude-opus-5-6",
+        "claude-fable-5-2",
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
       ],
-      "outputTokens": 7029,
+      "outputTokens": 333839,
       "period": "2026-12-23",
-      "totalCost": 2.2036298000000003,
-      "totalTokens": 1865058
+      "totalCost": 43.44680798000002,
+      "totalTokens": 60136385
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 134694,
+      "cacheReadTokens": 935968,
+      "inputTokens": 14,
+      "metadata": {
+        "agents": [
+          "claude"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 134694,
+          "cacheCreationTokens": 134694,
+          "cacheReadTokens": 935968,
+          "cost": 1.3864416,
+          "inputTokens": 14,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 6082
+        }
+      ],
+      "modelsUsed": [
+        "claude-opus-5-5"
+      ],
+      "outputTokens": 6082,
+      "period": "2026-12-24",
+      "totalCost": 1.3864416,
+      "totalTokens": 1076758
     }
   ],
   "totals": {
-    "totalTokens": 7684545415,
-    "inputTokens": 43976139,
-    "outputTokens": 39318120,
-    "cacheCreationTokens": 208361653,
-    "cacheReadTokens": 7392889503,
-    "totalCost": 8262.266204650003
+    "totalTokens": 7743893500,
+    "inputTokens": 43976863,
+    "outputTokens": 39651012,
+    "cacheCreationTokens": 210135437,
+    "cacheReadTokens": 7450130188,
+    "totalCost": 8304.895824430003
   },
   "tools": [
     [
       "Claude Code",
-      7781.1526166500025
+      7823.782236430003
     ],
     [
       "Codex",
