@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "uc-work",
-  "updatedAt": "2026-12-29T00:52:02.589Z",
+  "updatedAt": "2026-12-30T00:37:09.701Z",
   "daily": [
     {
       "agent": "all",
@@ -4157,20 +4157,69 @@
       "period": "2026-12-24",
       "totalCost": 19.7879214,
       "totalTokens": 25056526
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 1942691,
+      "cacheReadTokens": 41033028,
+      "inputTokens": 438,
+      "metadata": {
+        "agents": [
+          "claude"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 707182,
+          "cacheCreationTokens": 707182,
+          "cacheReadTokens": 21939669,
+          "cost": 20.740501799999983,
+          "inputTokens": 232,
+          "modelName": "claude-fable-5-2",
+          "outputTokens": 125895
+        },
+        {
+          "cacheCreation1hTokens": 994595,
+          "cacheCreationTokens": 994595,
+          "cacheReadTokens": 14760949,
+          "cost": 12.988769799999998,
+          "inputTokens": 150,
+          "modelName": "claude-opus-5-6",
+          "outputTokens": 103961
+        },
+        {
+          "cacheCreation1hTokens": 240914,
+          "cacheCreationTokens": 240914,
+          "cacheReadTokens": 4332410,
+          "cost": 3.1678379999999997,
+          "inputTokens": 56,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 18691
+        }
+      ],
+      "modelsUsed": [
+        "claude-fable-5-2",
+        "claude-opus-5-6",
+        "claude-opus-5-5"
+      ],
+      "outputTokens": 248547,
+      "period": "2026-12-29",
+      "totalCost": 36.89710959999998,
+      "totalTokens": 43224704
     }
   ],
   "totals": {
-    "totalTokens": 7767873268,
-    "inputTokens": 43977129,
-    "outputTokens": 39759715,
-    "cacheCreationTokens": 210808157,
-    "cacheReadTokens": 7473328267,
-    "totalCost": 8323.297304230004
+    "totalTokens": 7811097972,
+    "inputTokens": 43977567,
+    "outputTokens": 40008262,
+    "cacheCreationTokens": 212750848,
+    "cacheReadTokens": 7514361295,
+    "totalCost": 8360.194413830004
   },
   "tools": [
     [
       "Claude Code",
-      7842.2118822300035
+      7879.108991830004
     ],
     [
       "Codex",
